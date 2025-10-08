@@ -1,0 +1,31 @@
+package com.programmingtechie.product_service.productService;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.programmingtechie.product_service.Model.Product;
+import com.programmingtechie.product_service.dto.ProductRequest;
+import com.programmingtechie.product_service.repo.ProductRepository;
+
+@Service
+public class ProductService {
+	
+	@Autowired
+	private ProductRepository productRepository;
+	
+	public void createProduct(ProductRequest productRequest) {
+		
+		Product product = new Product();
+		
+		if(product.getId() != null)
+			product.setId(productRequest.getId());
+		
+		product.setName(productRequest.getName());
+		product.setDescription(productRequest.getDescription());
+		product.setPrice(productRequest.getPrice());
+		
+		
+		
+	}
+
+} 

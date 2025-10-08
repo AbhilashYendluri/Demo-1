@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;oauth2.pkce.deo&apos; to &apos;oauth2.pkce.demo&apos;&#x0D;&#x0A;- Original project: &apos;oauth2-pkce-demo&apos;&#x0D;&#x0A;- Original element: &apos;oauth2-pkce-demo/src/main/java/oauth2.pkce.deo&apos;&#x0D;&#x0A;- Renamed element: &apos;oauth2-pkce-demo/src/main/java/oauth2.pkce.demo&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;oauth2.pkce.deo&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;oauth2.pkce.deo" name="oauth2.pkce.demo" qualified="false" references="true" stamp="1753203795782" textual="false" version="1.0"/>
+</session>

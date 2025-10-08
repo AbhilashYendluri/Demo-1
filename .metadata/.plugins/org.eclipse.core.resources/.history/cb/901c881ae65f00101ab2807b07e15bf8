@@ -1,0 +1,5 @@
+package com.programmingtechie.product_service.configuration;
+
+public class OpenApiConfig {
+
+}
